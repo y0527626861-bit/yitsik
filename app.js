@@ -312,8 +312,14 @@
     const waHtml = SITE_CONFIG.whatsappNumber
       ? `<a class="social-btn wa" href="https://wa.me/${escapeHtml(SITE_CONFIG.whatsappNumber)}?text=${encodeURIComponent("היי יצחק, הגעתי דרך האתר yitsik.pages.dev")}" target="_blank" rel="noopener noreferrer">${ICONS.whatsapp}<span>וואטסאפ ישיר</span></a>`
       : "";
+    const isMobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+    const mailHref = SITE_CONFIG.contactEmail
+      ? isMobile
+        ? `mailto:${escapeHtml(SITE_CONFIG.contactEmail)}`
+        : `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(SITE_CONFIG.contactEmail)}`
+      : "";
     const mailHtml = SITE_CONFIG.contactEmail
-      ? `<a class="social-btn mail" href="mailto:${escapeHtml(SITE_CONFIG.contactEmail)}">${ICONS.mail}<span>${escapeHtml(SITE_CONFIG.contactEmail)}</span></a>`
+      ? `<a class="social-btn mail" href="${mailHref}"${isMobile ? "" : ' target="_blank" rel="noopener noreferrer"'} aria-label="שליחת מייל ליצחק גולדברג">${ICONS.mail}<span>מייל</span></a>`
       : "";
     const shareHtml = `<button class="social-btn share" type="button" id="copySiteSocialBtn">${ICONS.copy}<span>העתק קישור לאתר</span></button>`;
 
