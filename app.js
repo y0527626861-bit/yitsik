@@ -309,14 +309,15 @@
     const fbHtml = SITE_CONFIG.facebookUrl
       ? `<a class="social-btn fb" href="${escapeHtml(SITE_CONFIG.facebookUrl)}" target="_blank" rel="noopener noreferrer">${ICONS.facebook}<span>פייסבוק</span></a>`
       : `<button class="social-btn fb is-soon" type="button" id="fbSoonBtn">${ICONS.facebook}<span>פייסבוק — בקרוב</span></button>`;
-    const mailHtml = SITE_CONFIG.contactEmail
-      ? `<a class="social-btn mail" href="mailto:${escapeHtml(SITE_CONFIG.contactEmail)}">${ICONS.mail}<span>שלחו מייל</span></a>`
-      : `<button class="social-btn share" type="button" id="copySiteSocialBtn">${ICONS.copy}<span>העתק קישור לאתר</span></button>`;
-    const shareHtml = SITE_CONFIG.contactEmail
-      ? `<button class="social-btn share" type="button" id="copySiteSocialBtn">${ICONS.copy}<span>העתק קישור לאתר</span></button>`
+    const waHtml = SITE_CONFIG.whatsappNumber
+      ? `<a class="social-btn wa" href="https://wa.me/${escapeHtml(SITE_CONFIG.whatsappNumber)}?text=${encodeURIComponent("היי יצחק, הגעתי דרך האתר yitsik.pages.dev")}" target="_blank" rel="noopener noreferrer">${ICONS.whatsapp}<span>וואטסאפ ישיר</span></a>`
       : "";
+    const mailHtml = SITE_CONFIG.contactEmail
+      ? `<a class="social-btn mail" href="mailto:${escapeHtml(SITE_CONFIG.contactEmail)}">${ICONS.mail}<span>${escapeHtml(SITE_CONFIG.contactEmail)}</span></a>`
+      : "";
+    const shareHtml = `<button class="social-btn share" type="button" id="copySiteSocialBtn">${ICONS.copy}<span>העתק קישור לאתר</span></button>`;
 
-    socialButtonsEl.innerHTML = ytHtml + fbHtml + mailHtml + shareHtml;
+    socialButtonsEl.innerHTML = waHtml + mailHtml + ytHtml + fbHtml + shareHtml;
 
     const fbSoon = document.getElementById("fbSoonBtn");
     if (fbSoon) {

@@ -1054,7 +1054,10 @@ main { flex: 1; }
 .social-btn.fb { color: #1877f2; border-color: rgba(24, 119, 242, 0.3); }
 .social-btn.fb.is-soon { opacity: 0.72; border-style: dashed; cursor: default; }
 .social-btn.share { color: var(--primary); border-color: rgba(91, 76, 245, 0.3); }
-.social-btn.mail { color: var(--whatsapp); border-color: rgba(22, 163, 74, 0.3); }
+.social-btn.wa { color: var(--whatsapp); border-color: rgba(22, 163, 74, 0.34); }
+.social-btn.wa:hover { background: var(--whatsapp-soft); border-color: var(--whatsapp); }
+.social-btn.mail { color: var(--mail); border-color: rgba(37, 99, 235, 0.34); }
+.social-btn.mail:hover { background: var(--mail-soft); border-color: var(--mail); }
 
 /* Blog Modal */
 .modal-backdrop {

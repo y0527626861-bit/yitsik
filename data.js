@@ -12,8 +12,10 @@ const SITE_CONFIG = {
   shareSiteText: "כדאי להציץ! האתר של יצחק — כל התוכנות, הפלייליסטים והתכנים במקום אחד:",
   // כתובת דף הפייסבוק (תעודכן ברגע שנקבל את הקישור)
   facebookUrl: "https://www.facebook.com/yitsik1",
-  // מייל ליצירת קשר ציבורית (אפשר למלא כאן מייל עסקי/ציבורי שיוצג באתר)
-  contactEmail: "",
+  // מייל ליצירת קשר ציבורית
+  contactEmail: "y0527626861@gmail.com",
+  // מספר וואטסאפ בפורמט בינלאומי ללא + (לפנייה ישירה)
+  whatsappNumber: "972527626861",
   youtubeChannelUrl: "https://www.youtube.com/channel/UCTGyY7Iz0w0XDueLyvKRhCA"
 };
 
