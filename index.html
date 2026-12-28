@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>הכלים של יצחק</title>
-  <meta name="description" content="כל התוכנות, האתרים והתכנים של יצחק במקום אחד — לחיצה אחת לפתיחה או לשיתוף מהיר." />
-  <meta property="og:title" content="הכלים של יצחק" />
-  <meta property="og:description" content="כל התוכנות, האתרים והתכנים של יצחק במקום אחד — פשוט לבחור, לפתוח או לשתף." />
+  <title>יצחק גולדברג — הכלים, התכנים והיצירה</title>
+  <meta name="description" content="הבית הדיגיטלי של יצחק גולדברג: תוכנות למידה, ערוץ יוטיוב, פלייליסטים, בלוגים והספר שוקולד 100% קקאו." />
+  <meta property="og:title" content="יצחק גולדברג — הכלים של יצחק" />
+  <meta property="og:description" content="תוכנות למידה, ערוץ יוטיוב, פלייליסטים, בלוגים והספר שבדרך — הכול במקום אחד." />
   <meta property="og:type" content="website" />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%234f46e5'/%3E%3Cstop offset='50%25' stop-color='%23ec4899'/%3E%3Cstop offset='100%25' stop-color='%23f59e0b'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='18' fill='url(%23g)'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial' font-size='32' font-weight='bold' fill='white'%3E%D7%99%3C/text%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -26,10 +26,19 @@
   <div class="page-shell">
     <!-- Top bar -->
     <header class="topbar">
-      <div class="brand-chip">
+      <a class="brand-chip" href="#top">
         <span class="brand-dot" aria-hidden="true"></span>
-        <span>קישורים מהירים לשיתוף</span>
-      </div>
+        <span id="brandName">יצחק גולדברג</span>
+      </a>
+
+      <nav class="quick-nav" aria-label="ניווט מהיר">
+        <a href="#tools">כלים</a>
+        <a href="#playlists">פלייליסטים</a>
+        <a href="#book">הספר</a>
+        <a href="#blog">בלוג</a>
+        <a href="#contact">יצירת קשר</a>
+      </nav>
+
       <div class="topbar-actions">
         <button id="shareSiteBtn" class="ghost-btn" type="button" title="העתק קישור לאתר הזה">
           <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -39,7 +48,7 @@
             <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
             <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
           </svg>
-          <span>שתף את האתר</span>
+          <span>שתף</span>
         </button>
         <button id="themeToggle" class="icon-btn" type="button" aria-label="החלף מצב תצוגה" title="מצב בהיר / כהה">
           <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -54,21 +63,21 @@
     </header>
 
     <!-- Hero -->
-    <section class="hero">
+    <section id="top" class="hero">
       <div class="hero-avatar-wrap" aria-hidden="true">
         <div class="hero-avatar-ring"></div>
         <div class="hero-avatar">י</div>
       </div>
       <h1 id="siteTitle" class="hero-title">הכלים של יצחק</h1>
       <p id="siteSubtitle" class="hero-subtitle">
-        כל התוכנות, האתרים, הערוץ והפלייליסטים שיצרתי במקום אחד — פשוט לבחור, לפתוח או לשתף.
+        הבית הדיגיטלי שלי: תוכנות למידה, ערוץ יוטיוב, פלייליסטים, בלוגים והספר שבדרך — הכול במקום אחד.
       </p>
 
       <!-- Live mini stats -->
       <div id="statsStrip" class="stats-strip" aria-hidden="true"></div>
 
       <!-- Filter Pills -->
-      <nav class="filter-bar" aria-label="סינון קטגוריות">
+      <nav id="tools" class="filter-bar" aria-label="סינון קטגוריות">
         <button class="filter-pill active" data-filter="all" type="button">הכל</button>
         <button class="filter-pill" data-filter="tools" type="button">תוכנות וכלים</button>
         <button class="filter-pill" data-filter="channels" type="button">ערוצים</button>
@@ -76,30 +85,102 @@
       </nav>
     </section>
 
-    <!-- Main Cards Grid -->
     <main>
+      <!-- Main Cards Grid -->
       <div id="cardsGrid" class="cards-grid" aria-live="polite"></div>
 
-      <!-- Dedicated Playlists Section (grouped by topic) -->
-      <section class="playlists-section" aria-labelledby="playlistsHeading">
+      <!-- Playlists Section -->
+      <section id="playlists" class="section-panel playlists-section" aria-labelledby="playlistsHeading">
         <div class="section-header">
           <div>
-            <span class="section-kicker">YouTube & NotebookLM</span>
+            <span class="section-kicker kicker-rose">YouTube & NotebookLM</span>
             <h2 id="playlistsHeading" class="section-title">פלייליסטים לפי נושאים</h2>
             <p class="section-desc">
-              במקום להעמיס על המסך הראשי — כאן כל פלייליסט מקבל צבע ותגית משלו לפי נושא.
+              כל נושא מרוכז בפלייליסט מסודר עם צבע, תגית וכפתורי שיתוף מהירים.
             </p>
           </div>
           <div id="playlistTopicFilters" class="topic-filters" aria-label="סינון פלייליסטים לפי נושא"></div>
         </div>
         <div id="playlistsGrid" class="playlists-grid"></div>
       </section>
+
+      <!-- Book Showcase Section -->
+      <section id="book" class="book-section" aria-labelledby="bookHeading">
+        <div class="book-visual" aria-hidden="true">
+          <div class="book-cover">
+            <span class="book-cover-top">יצחק גולדברג</span>
+            <div class="book-cover-title">
+              <span>שוקולד</span>
+              <strong>100%</strong>
+              <span>קקאו</span>
+            </div>
+            <span class="book-cover-bottom">בקרוב</span>
+          </div>
+        </div>
+        <div class="book-content">
+          <span class="section-kicker kicker-amber" id="bookBadge">בקרוב לדפוס</span>
+          <h2 id="bookHeading" class="section-title">שוקולד 100% קקאו</h2>
+          <p id="bookTagline" class="book-tagline"></p>
+          <p id="bookDesc" class="section-desc"></p>
+          <div id="bookHighlights" class="book-highlights"></div>
+          <div class="book-actions">
+            <a href="#contact" class="primary-cta">
+              <span>עדכנו אותי כשיוצא</span>
+            </a>
+            <button id="shareBookBtn" class="action-btn action-copy" type="button">
+              <span>העתק קישור לאזור הספר</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Blog Section -->
+      <section id="blog" class="section-panel blog-section" aria-labelledby="blogHeading">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker kicker-indigo">מחשבות וכלים</span>
+            <h2 id="blogHeading" class="section-title">בלוג ומאמרים קצרים</h2>
+            <p class="section-desc">
+              תובנות קצרות על למידה, תת-מודע, פסיכולוגיה ומאחורי הקלעים של היצירה.
+            </p>
+          </div>
+        </div>
+        <div id="blogGrid" class="blog-grid"></div>
+      </section>
+
+      <!-- Contact & Socials Section -->
+      <section id="contact" class="contact-section" aria-labelledby="contactHeading">
+        <div class="contact-inner">
+          <span class="section-kicker kicker-emerald">נשארים בקשר</span>
+          <h2 id="contactHeading" class="section-title">יצירת קשר ורשתות</h2>
+          <p class="section-desc">
+            רוצים לשאול שאלה, לשתף פעולה, להתעדכן על הספר או על מנויים ל-EnglishMaster? בואו נתחבר!
+          </p>
+          <div id="socialButtons" class="social-grid"></div>
+        </div>
+      </section>
     </main>
 
     <!-- Footer -->
     <footer class="footer">
-      <p id="footerNote">נבנה באהבה על ידי יצחק • המקום של כל הדברים הטובים</p>
+      <p id="footerNote">נבנה באהבה על ידי יצחק גולדברג • yitsik.pages.dev</p>
     </footer>
+  </div>
+
+  <!-- Blog Reader Modal -->
+  <div id="blogModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-card">
+      <button id="modalClose" class="modal-close" type="button" aria-label="סגור חלון">✕</button>
+      <div class="modal-meta">
+        <span id="modalTag" class="pl-topic"></span>
+        <span id="modalDate" class="modal-date"></span>
+      </div>
+      <h3 id="modalTitle" class="modal-title"></h3>
+      <div id="modalBody" class="modal-body"></div>
+      <div class="modal-actions">
+        <a id="modalCta" class="primary-cta" href="#" target="_blank" rel="noopener noreferrer"></a>
+      </div>
+    </div>
   </div>
 
   <!-- Toast Notification -->
