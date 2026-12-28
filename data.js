@@ -15,7 +15,7 @@ const SITE_CONFIG = {
   // מייל ליצירת קשר ציבורית
   contactEmail: "y0527626861@gmail.com",
   // מספר וואטסאפ בפורמט בינלאומי ללא + (לפנייה ישירה)
-  whatsappNumber: "972527626861",
+  whatsappNumber: "972522294017",
   youtubeChannelUrl: "https://www.youtube.com/channel/UCTGyY7Iz0w0XDueLyvKRhCA"
 };
 
