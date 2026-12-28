@@ -11,7 +11,7 @@ const SITE_CONFIG = {
   footerNote: "נבנה באהבה על ידי יצחק גולדברג • yitsik.pages.dev",
   shareSiteText: "כדאי להציץ! האתר של יצחק — כל התוכנות, הפלייליסטים והתכנים במקום אחד:",
   // כתובת דף הפייסבוק (תעודכן ברגע שנקבל את הקישור)
-  facebookUrl: "",
+  facebookUrl: "https://www.facebook.com/yitsik1",
   // מייל ליצירת קשר ציבורית (אפשר למלא כאן מייל עסקי/ציבורי שיוצג באתר)
   contactEmail: "",
   youtubeChannelUrl: "https://www.youtube.com/channel/UCTGyY7Iz0w0XDueLyvKRhCA"
