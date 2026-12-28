@@ -130,13 +130,15 @@ const PLAYLISTS = [
     shareText: "פלייליסט סרטונים מלא לבגרות בספרות תשפ״ז:"
   },
   {
-    id: "pl-more-soon",
-    title: "נושאים נוספים בקרוב",
-    topic: "כללי",
-    status: "soon",
-    url: "",
-    description: "כל תיקייה חדשה ב-NotebookLM תיכנס כאן כפלייליסט מסודר לפי נושא.",
-    accent: "cyan"
+    id: "pl-galilee",
+    title: "דתות ועדות בגליל (6 פרקים)",
+    topic: "היסטוריה ותרבות",
+    status: "live",
+    url: "https://www.youtube.com/playlist?list=PLMD7CFAQ_D7Q",
+    description:
+      "מסע מרתק בין האמונות והקהילות של הגליל: פסיפס אנושי חי, יהדות וקבלה בצפת, אסלאם, דרוזים, בהאים ואחמדים.",
+    accent: "cyan",
+    shareText: "סדרה מרתקת בת 6 פרקים על דתות ועדות בגליל:"
   }
 ];
 
