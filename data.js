@@ -111,13 +111,14 @@ const PLAYLISTS = [
     shareText: "פלייליסט סרטונים מלא לבגרות בספרות תשפ״ז:"
   },
   {
-    id: "pl-history-soon",
-    title: "פלייליסט היסטוריה",
-    topic: "היסטוריה",
-    status: "soon",
-    url: "",
-    description: "סדרות לימוד והסברים מ-NotebookLM לפי פרקי הבגרות בהיסטוריה.",
-    accent: "violet"
+    id: "pl-mind-growth",
+    title: "נפש, תת-מודע והתפתחות אישית",
+    topic: "התפתחות אישית",
+    status: "live",
+    url: "https://www.youtube.com/playlist?list=PLOLr9VKXNoZI",
+    description: "סדרת סרטוני עומק על תת-מודע, פסיכולוגיה, משמעות והגשמה בעולם המעשה.",
+    accent: "violet",
+    shareText: "פלייליסט חדש ומרתק על נפש, תת-מודע והתפתחות אישית:"
   },
   {
     id: "pl-more-soon",

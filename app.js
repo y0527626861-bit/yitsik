@@ -99,7 +99,7 @@
   statsStripEl.innerHTML = `
     <span class="stat-chip"><strong>${liveToolsCount}</strong> תוכנות חיות</span>
     <span class="stat-chip"><strong>${liveChannelsCount}</strong> ערוץ YouTube</span>
-    <span class="stat-chip"><strong>${livePlaylistsCount}</strong> פלייליסט פעיל</span>
+    <span class="stat-chip"><strong>${livePlaylistsCount}</strong> ${livePlaylistsCount === 1 ? "פלייליסט פעיל" : "פלייליסטים פעילים"}</span>
   `;
 
   // Toast helper
